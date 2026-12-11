@@ -3,7 +3,7 @@
   "repository": "Fin2003/monitor-windows",
   "repositoryId": "1408529773",
   "repositoryCreatedAt": "2026-10-07",
-  "updatedAt": "2026-12-10T08:50:41.831Z",
+  "updatedAt": "2026-12-11T05:54:07.444Z",
   "observedFrom": "2026-10-07",
   "backfill": {
     "generatedAt": "2026-10-07T09:16:44.074Z",
@@ -328,6 +328,11 @@
     },
     {
       "date": "2026-12-10",
+      "count": 1,
+      "source": "observed"
+    },
+    {
+      "date": "2026-12-11",
       "count": 1,
       "source": "observed"
     }
